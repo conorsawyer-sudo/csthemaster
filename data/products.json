@@ -2,6 +2,48 @@
   "products": [
     {
       "track_stock": true,
+      "price": 6.99,
+      "preorder": false,
+      "japanese": false,
+      "stock": 40,
+      "title": "Pokémon TCG Surging Sparks Booster Pack (English)",
+      "dispatch": "fast",
+      "contents": "1 pack × 10 cards",
+      "image": "/img/int-tcg-surging-sparks-booster-packs.jpg",
+      "in_stock": true,
+      "description": "One sealed English booster pack from the Pokémon TCG Scarlet & Violet – Surging Sparks expansion. Each pack contains 10 cards. Pack artwork is chosen at random.\n\nSmall print: all packs are guaranteed unweighed and unscathed.",
+      "category": "p"
+    },
+    {
+      "track_stock": true,
+      "price": 7.99,
+      "preorder": false,
+      "japanese": false,
+      "stock": 40,
+      "title": "Pokémon TCG Phantasmal Flames Booster Pack (English)",
+      "dispatch": "fast",
+      "contents": "1 pack × 10 cards",
+      "image": "/img/int-tcg-phantasmal-flames-booster-packs.jpg",
+      "in_stock": true,
+      "description": "One sealed English booster pack from the Pokémon TCG Mega Evolution – Phantasmal Flames expansion. Each pack contains 10 cards. Pack artwork is chosen at random.\n\nSmall print: all packs are guaranteed unweighed and unscathed.",
+      "category": "p"
+    },
+    {
+      "track_stock": true,
+      "price": 6.69,
+      "preorder": false,
+      "japanese": false,
+      "stock": 40,
+      "title": "Pokémon TCG Mega Evolution Booster Pack (English)",
+      "dispatch": "fast",
+      "contents": "1 pack × 10 cards",
+      "image": "/img/int-tcg-mega-evolution-booster-packs.jpg",
+      "in_stock": true,
+      "description": "One sealed English booster pack from Pokémon TCG Mega Evolution, the first set of the Mega Evolution series. Each pack contains 10 cards. Pack artwork is chosen at random.\n\nSmall print: all packs are guaranteed unweighed and unscathed.",
+      "category": "p"
+    },
+    {
+      "track_stock": true,
       "price": 49.99,
       "preorder": false,
       "japanese": false,
@@ -658,13 +700,17 @@
       "image": "/img/japanese-ex-cards-bundle-25-pok-mon-mystery-pull.webp"
     },
     {
-      "title": "Destined Rival Booster Pack – 10 Cards (Sealed) – MUST-HAVE",
-      "price": 7.89,
-      "in_stock": true,
-      "category": "p",
-      "japanese": false,
+      "track_stock": true,
+      "price": 7.99,
       "preorder": false,
-      "image": "/img/destined-rival-booster-pack-10-cards-sealed-must-have.webp"
+      "japanese": false,
+      "stock": 40,
+      "title": "Pokémon TCG Destined Rivals Booster Pack (English)",
+      "contents": "1 pack × 10 cards",
+      "image": "/img/int-tcg-destined-rivals-booster-packs.jpg",
+      "in_stock": true,
+      "description": "One sealed English booster pack from the Pokémon TCG Scarlet & Violet – Destined Rivals expansion. Each pack contains 10 cards. Pack artwork is chosen at random.\n\nSmall print: all packs are guaranteed unweighed and unscathed.",
+      "category": "p"
     },
     {
       "title": "Ninja Spinner Booster Pack – 5 Cards (Sealed) – FLASH SALE",
