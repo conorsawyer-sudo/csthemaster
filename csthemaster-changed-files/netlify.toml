@@ -1,0 +1,58 @@
+[build]
+  publish = "."
+  command = "node scripts/sync-products.js"
+
+[functions]
+  directory = "netlify/functions"
+
+# One address for the shop: www.int-tcg.com always goes to int-tcg.com
+# (Google Ads conversion matching uses int-tcg.com without www).
+[[redirects]]
+  from = "https://www.int-tcg.com/*"
+  to = "https://int-tcg.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.int-tcg.com/*"
+  to = "https://int-tcg.com/:splat"
+  status = 301
+  force = true
+
+# Old product addresses -> new ones (product titles were changed, which changes the address).
+[[redirects]]
+  from = "/products/ninja-spinner-booster-pack-5-cards-sealed-flash-sale"
+  to = "/products/ninja-spinner-booster-pack-5-cards-sealed"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/products/mini-tin-bundle-50-cards-collectible-tin-gift-ready"
+  to = "/products/mini-tin-bundle-50-cards-collectible-tin"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/products/holo-mystery-pack-25-holo-cards-no-duplicates-display-ready"
+  to = "/products/holo-mystery-pack-25-holo-cards-no-duplicates"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/products/mega-holo-mystery-pack-40-holo-cards-rare-ex-v-top-rated"
+  to = "/products/mega-holo-mystery-pack-40-holo-cards-rare-ex-v"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/products/pokemon-mystery-pack-50-cards-40-common-10-holo-bestseller"
+  to = "/products/pokemon-mystery-pack-50-cards-40-common-10-holo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/products/destined-rival-booster-pack-10-cards-sealed-must-have"
+  to = "/products/pokemon-tcg-destined-rivals-booster-pack-english"
+  status = 301
+  force = true
+
