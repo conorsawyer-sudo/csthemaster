@@ -619,13 +619,15 @@
       "image": "/img/destined-rivals-case.webp"
     },
     {
-      "title": "Pokémon TCG: Mega Evolution — Pitch Black Booster Box (36 Packs)",
-      "price": 169.99,
-      "in_stock": true,
-      "category": "s",
-      "japanese": false,
+      "track_stock": true,
+      "price": 160.99,
       "preorder": false,
-      "image": "/img/pitch-black-booster-box.webp"
+      "japanese": false,
+      "stock": 6,
+      "title": "Pokémon TCG: Mega Evolution — Pitch Black Booster Box (36 Packs)",
+      "image": "/img/pitch-black-booster-box.webp",
+      "in_stock": true,
+      "category": "s"
     },
     {
       "title": "Chaos Rising Pokémon ETB",
