@@ -1,6 +1,17 @@
 {
   "products": [
     {
+      "track_stock": false,
+      "price": 179.99,
+      "preorder": false,
+      "japanese": false,
+      "title": "Pokémon TCG: Mega Evolution — Charizard Ultra-Premium Collection (English)",
+      "dispatch": "fast",
+      "image": "/img/img_3814.jpg",
+      "in_stock": true,
+      "category": "s"
+    },
+    {
       "track_stock": true,
       "price": 6.99,
       "preorder": false,
@@ -120,7 +131,7 @@
       "preorder": true,
       "title": "Storm Emerald Japanese Booster Box",
       "price": 55,
-      "image": "/img/whatsapp-image-2026-11-16-at-17.07.38.jpeg"
+      "image": "/img/img_3811.jpg"
     },
     {
       "title": "Pokémon TCG Mega Symphonia Japanese Booster Box",
@@ -138,7 +149,7 @@
       "category": "s",
       "japanese": true,
       "preorder": false,
-      "image": "/img/screenshot-2026-11-16-at-16.53.57.png"
+      "image": "/img/img_3815.jpg"
     },
     {
       "title": "Random Japanese PSA Slab – Graded Pokémon Card",
@@ -625,7 +636,7 @@
       "japanese": false,
       "stock": 6,
       "title": "Pokémon TCG: Mega Evolution — Pitch Black Booster Box (36 Packs)",
-      "image": "/img/pitch-black-booster-box.webp",
+      "image": "/img/img_3810.jpg",
       "in_stock": true,
       "category": "s"
     },
